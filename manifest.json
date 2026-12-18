@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "supercleanse.chopshop",
   "name": "Chopshop",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "Blair Williams",
   "license": "MIT",
-  "description": "A lean, AI-first multitrack audio arranger for Omarchy. Open a Reaper .RPP project (or start an empty one), lay audio files out on tracks, move, trim and split them, set volume, pan, mute and solo per track, scrub, play, and export the mix to a 24-bit WAV. Projects are saved as Reaper .RPP files with everything Chopshop doesn't understand kept exactly as Reaper wrote it, so a session moves between the two without loss. Annotations (a point, a range, a track, or the whole song) live beside the project as a plain Markdown checklist that an AI can read, act on and tick off, and Chopshop reloads it live; song-level ones also become Reaper markers and regions. Adds a bar button that opens Chopshop.",
+  "description": "A lean, AI-first multitrack audio arranger for Omarchy. Opens and saves Reaper .RPP projects and keeps anything it does not understand. Waveforms, scrub, split, trim, move, per-track volume, pan, mute and solo, drag-in samples, undo, and export to WAV. Pin annotations to a moment, a range or a track; they live beside the project as a plain Markdown checklist, ready to hand to an AI. Adds a bar button that opens Chopshop.",
   "homepage": "https://github.com/SuperCleanse/omarchy-chopshop",
   "kinds": [
     "bar-widget"
