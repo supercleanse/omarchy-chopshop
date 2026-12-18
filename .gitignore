@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 *.chopshop-peaks
 tmp/
+
+# macOS metadata
+._*
+.DS_Store
